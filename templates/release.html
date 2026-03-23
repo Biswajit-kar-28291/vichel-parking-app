@@ -1,0 +1,39 @@
+{% extends 'user_dashboard.html'%}
+
+{%block link%}
+<link rel="stylesheet" href="/static/css/release.css">
+<link rel="stylesheet" href="/static/css/user.css">
+{%endblock%}
+
+{%block dashboard%}
+<div class="login_form">
+                    <h1>Release the parking spot</h1>
+                    <form action="{{url_for('release',u_id=history.user_id,id=history.id)}}" method="post">
+
+                        <label for="text">Spot Id:</label><br>
+                        <input type="text" placeholder="Spot ID" value="{{history.spot_id}}" readonly><br>
+
+                        <label for="text">Vechile Number:</label><br>
+                        <input type="text" placeholder="v_no" value="{{history.v_no}}" readonly><br>
+
+
+                        <label for="time">Parking Time:</label><br>
+                        <input type="text" placeholder="P_Time" value="{{history.start_time}}" readonly><br>
+
+                        <label for="time">Releasing Time:</label><br>
+                        <input type="text" placeholder="r_time" value="{{end_time}}" readonly><br>
+
+                        
+                        <label for="Number">Total Cost:</label><br>
+                        <input type="number" placeholder="Cost" value="{{cost}}" readonly><br>
+                        <div class="button">
+                            <a href="/user_dashboard/{{history.user_id}}"><input type="button" value="cancel"></a>
+                            <input type="submit" value="release">
+                       
+                        </div>
+
+                    </form>
+                    
+                     
+                </div>
+{%endblock%}

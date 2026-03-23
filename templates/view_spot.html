@@ -1,0 +1,48 @@
+{% extends 'admin_dashboard.html'%}
+
+{%block link%}
+<link rel="stylesheet" href="/static/css/release.css">
+<link rel="stylesheet" href="/static/css/user.css">
+{%endblock%}
+
+{%block dashboard%}
+<div class="login_form">
+                    <h1>view/Delete Parking Lot</h1>
+                    <form action="/view_parking_spot/{{spot.spot_id}}" method="post">
+
+                        <label for="text">spot id :</label><br>
+                        <input type="text" value="{{spot.spot_id}}" name="prime_location_name"><br>
+                        <div class="status">
+                        {% if spot.status=="A"%}
+                    
+                        <label for="text">Status:</label>
+                        <a href=""><input type="button" name="" id="" value="A" disabled style="cursor: not-allowed;"></a>
+                        {%else%}
+                         <label for="text">Status:</label>
+                        <a href="/status_details/{{spot.spot_id}}"><input type="button" name="" id="" value="O" ></a>
+                        {%endif%}
+                        </div>
+
+                       
+                         <div class="button">
+                      
+                        <a href="{{url_for('admin')}}"><input type="button" name="" id="" value="Cancel" ></a>
+                        {% if spot.status=="A"%}
+                    
+                        <input type="submit" value="Delete" >
+                        {%else%}
+                         <input type="submit" value="Delete" disabled style="cursor: not-allowed;">
+                        {%endif%}
+                     
+                     
+                    </div>
+
+
+                        
+                        
+
+                    </form>
+                   
+                     
+                </div>
+{%endblock%}

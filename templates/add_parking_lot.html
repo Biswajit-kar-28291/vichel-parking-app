@@ -1,0 +1,46 @@
+{% extends 'admin_dashboard.html'%}
+
+{%block link%}
+<link rel="stylesheet" href="/static/css/release.css">
+<link rel="stylesheet" href="/static/css/user.css">
+{%endblock%}
+
+{%block dashboard%}
+<div class="login_form">
+                    <h1>New Parking Lot</h1>
+                    <form action="/add_prking_lot" method="post">
+
+                        <label for="text">Prime Location Name:</label><br>
+                        <input type="text" placeholder="name" name="prime_location_name"><br>
+
+                       <label for="address">Address:</label><br>
+                       <textarea name="address" id="" placeholder="enter your address"></textarea>
+
+                        <label for="text">Pin Code:</label><br>
+                        <input type="text" placeholder="Pin Code" name="pincode"><br>
+
+                        
+                        <label for="Number">Price(Per Hour):</label><br>
+                        <input type="number" placeholder="Cost" name="price_per_hour"><br>
+
+                        <label for="Number">Maximum Spots:</label><br>
+                        <input type="number" placeholder="Cost" name="max_spots"><br>
+
+                        <!-- <input type="submit" value="+Add" >
+                         <a href="{{url_for('admin')}}"><input type="submit" name="" id="" value="Cancel" ></a> -->
+                         <div class="button">
+                      
+                        <a href="{{url_for('admin')}}"><input type="button" name="" id="" value="Cancel" ></a>
+                     <input type="submit" value="+Add" >
+                     
+                    </div>
+
+
+                        
+                        
+
+                    </form>
+                   
+                     
+                </div>
+{%endblock%}

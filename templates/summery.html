@@ -1,0 +1,114 @@
+
+
+{% extends 'user_dashboard.html'%}
+
+{%block link%}
+<link rel="stylesheet" href="/static/css/release.css">
+<link rel="stylesheet" href="/static/css/user.css">
+{%endblock%}
+
+{%block dashboard%}
+<div class="login_form">
+                    <div class="graph">
+
+
+                      <div class="thumb">
+                        <div class="bar" style="background:  rgb(89, 214, 226);">20</div>
+                        <div class="down">monday</div>
+                      </div>
+                      <div class="thumb">
+                        <div class="bar" style="height: 100px; background: rgb(111, 220, 220);">20</div>
+                        <div class="down">monday</div>
+                      </div>
+                      <div class="thumb">
+                        <div class="bar" style="height: 200px; background: rgb(180, 231, 104);">20</div>
+                        <div class="down" >monday</div>
+                      </div>
+                      <div class="thumb" style="height: 70px;">
+                        <div class="bar">20</div>
+                        <div class="down">monday</div>
+                      </div>
+                      
+                     
+                     
+                </div>
+                 <h5>Summery on already used parking spots</h5>
+{%endblock%}
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bar Chart</title>
+  <style>
+    .chart-container {
+      display: flex;
+      align-items: flex-end;
+      height: 300px;
+      width: 500px;
+      border-left: 2px solid #333;
+      border-bottom: 2px solid #333;
+      padding: 10px;
+      gap: 10px;
+    }
+
+    .bar {
+      width: 40px;
+      background-color: #3498db;
+      text-align: center;
+      color: white;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      font-size: 14px;
+    }
+
+    .bar-label {
+      margin-top: 5px;
+      text-align: center;
+    }
+
+    .bar-group {
+      display: flex;
+      flex-direction: column;
+      /* align-items: center; */
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Simple Bar Chart</h2>
+
+  <div class="chart-container">
+    <div class="bar-group">
+      <div class="bar" style="height: 100px;">10</div>
+      <div class="bar-label">J</div>
+    </div>
+    <div class="bar-group">
+      <div class="bar" style="height: 150px;">15</div>
+      <div class="bar-label">Feb</div>
+    </div>
+    <div class="bar-group">
+      <div class="bar" style="height: 200px;">20</div>
+      <div class="bar-label">Mar</div>
+    </div>
+    <div class="bar-group">
+      <div class="bar" style="height: 250px;">25</div>
+      <div class="bar-label">Apr</div>
+    </div>
+  </div>
+
+</body>
+</html> -->

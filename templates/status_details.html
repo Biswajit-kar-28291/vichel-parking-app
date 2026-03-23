@@ -1,0 +1,39 @@
+{% extends 'admin_dashboard.html'%}
+
+{%block link%}
+<link rel="stylesheet" href="/static/css/release.css">
+<link rel="stylesheet" href="/static/css/user.css">
+{%endblock%}
+
+{%block dashboard%}
+<div class="login_form">
+                    <h1>view/Delete Parking Lot</h1>
+                    <form action="/status_details/{{spot.spot_id}}" method="POST">
+
+                        <label for="text">spot id :</label><br>
+                        <input type="text" value="{{spot.spot_id}}" readonly><br>
+                        <label for="text">Coustomer id :</label><br>
+                        <input type="text" value="{{spot.user_id}}" readonly><br>
+                        <label for="text">Vehicle number :</label><br>
+                        <input type="text" value="{{spot.v_no}}" readonly><br>
+                        <label for="text">date/time of parking :</label><br>
+                        <input type="text" value="{{spot.start_time}}" readonly><br>
+                        <label for="text">cost :</label><br>
+                        <input type="text" value="{{price}}" readonly ><br>
+                        <div class="status">
+                      
+                    
+                       <input type="submit" value="Close" style="width: 50%;">
+                     
+                     
+                    </div>
+
+
+                        
+                        
+
+                    </form>
+                   
+                     
+                </div>
+{%endblock%}

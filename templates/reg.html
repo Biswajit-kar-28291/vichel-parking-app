@@ -1,0 +1,32 @@
+{% extends 'index.html'%}
+
+{% block l1%}
+<h5>Already Registerd? <a href="/login">Login</a></h5>
+{%endblock%}
+
+{%block l2%}
+<div class="login_form">
+                    <h1>Sign Up</h1>
+                    <form action="/register" method="post">
+
+                        <label for="email">Email Id:</label><br>
+                        <input type="email" placeholder="Enter your mail" name="email"><br>
+
+                        <label for="password">Password:</label><br>
+                        <input type="password" placeholder="password" name="password"><br>
+
+
+                        <label for="address">Address:</label><br>
+                        <textarea name="address" id="" placeholder="Enter your address" name="address"></textarea><br>
+
+                        
+                        <label for="pincode">Pin Code:</label><br>
+                        <input type="text" placeholder="Enter your pin code" name="pincode"><br>
+
+                        <input type="submit" value="Register" >
+
+                    </form>
+                     
+                     <h5>Already Registerd? <a href="/login">Login</a></h5>
+                </div>
+{%endblock%}

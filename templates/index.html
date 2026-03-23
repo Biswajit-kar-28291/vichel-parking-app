@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+    <link rel="stylesheet" href="/static/css/index.css">
+     {%block link%}
+    {%endblock%}
+</head>
+<body>
+    {%block content%}
+    <div class="mainbox">
+       
+        <div class="logo">
+            
+            <img src="https://static.vecteezy.com/system/resources/previews/016/774/584/non_2x/3d-parking-icon-on-transparent-background-free-png.png" alt="">
+            <p>Park Your Vichel</p>
+             {%block nav%}
+             {%endblock%}
+            
+        </div>
+       
+        {%block dashboard%}
+        <div class="content">
+            <div class="desc">
+                <h1>Create <br> New Account</h1>
+                {% block l1%}{% endblock %}
+
+                <div class="line"></div>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quae deserunt culpa dolore, maxime laudantium ea</p>
+
+                <button>Learn More</button>
+            </div>
+
+
+            <div class="input_part">
+                {%block l2%}{%endblock%}
+            </div>
+        </div>
+        {%endblock%}
+    </div>
+    {%endblock%}
+</body>
+</html>

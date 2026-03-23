@@ -1,0 +1,54 @@
+.login_form{
+    width: 60%;
+    margin: 35px auto;
+
+}
+.login_form h1{
+    color: aqua;
+}
+.button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    margin: auto;
+    gap: 30%;
+}
+form{
+    width: 80%;
+}
+.graph{
+    height: 300px;
+    width: 500px;
+    margin: 50px;
+    display: flex;
+    align-items: flex-end;
+    border-left: 2px solid aliceblue;
+    border-bottom: 2px solid aliceblue;
+    gap: 15px;
+}
+.thumb{
+   display: flex;
+   flex-direction: column;
+   padding: 15px;
+}
+.bar{
+    background-color: rgb(211, 183, 183);
+    border-radius: 10px;
+     width: 50px;
+    height: 150px;
+    /* background-color: rgb(86, 63, 63); */
+    display: flex;
+    align-items: flex-end;
+    color: rgb(254, 249, 214);
+    justify-content: center;
+    /* flex-direction: column; */
+}
+.bar:hover{
+    transform: scale(1.01);
+    filter: blur(0.4px);
+}
+
+.down{
+    margin: 8px;
+}

@@ -1,0 +1,71 @@
+{% extends 'index.html'%}
+
+{%block link%}
+<link rel="stylesheet" href="/static/css/user.css">
+<link rel="stylesheet" href="/static/css/index.css">
+{%endblock%}
+
+
+{%block nav%}
+<div class="e">
+    <a href=""> Edit Profile</a>
+</div>
+<div class="a">
+    <a href="{{url_for('admin')}}">Home</a>
+    <a href="{{url_for('all_users')}}">User</a>
+    <a href="#">Search</a>
+
+<a href="#">Summary</a>
+<a href="{{url_for('login')}}">Logout</a>
+</div>
+
+
+{%endblock%}
+
+{% block dashboard%}
+    <div class="history_header">
+        <h3>parcking lots</h3>
+    </div>
+
+
+
+<div class="container-1">
+    {% for i in lot%}
+    <div class="details">
+    <div class="upper">
+       <h2>{{i.prime_location_name}}</h2> 
+        <div class="a">
+            <a href="{{url_for('edit_parking_lot',id=i.lot_id)}}">Edit |</a>
+            <a href="{{url_for('delete',id=i.lot_id)}}">Delete</a>
+        </div>
+        {% set ns = namespace(count=0) %}
+{% for j in spot %}
+    {% if j.lot_id == i.lot_id and j.status == "O" %}
+        {% set ns.count = ns.count + 1 %}
+    {% endif %}
+{% endfor %}
+        <p>(Occupied:{{ns.count}}/{{i.max_spots}})</p>
+        </div>
+
+        <div class="lower">
+
+            {% for j in spot %}
+            {% if j.lot_id== i.lot_id%}
+            <a href="/view_parking_spot/{{j.spot_id}}"><button class="{{j.status}}">{{j.status}}</button></a>
+            {%endif%}
+            
+            {% endfor %}
+            
+            
+        </div>
+        
+        </div>
+    
+    {%endfor%}
+</div>
+    
+<div class="add-btn" >
+    <a href="{{url_for('add_parking_lot')}}"><button>+ Add More</button></a>
+</div>
+
+{%endblock%}

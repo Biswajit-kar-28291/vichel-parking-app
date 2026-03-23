@@ -1,0 +1,32 @@
+{% extends 'user_dashboard.html'%}
+
+{% block link %}
+<link rel="stylesheet" href="/static/css/release.css">
+<link rel="stylesheet" href="/static/css/user.css">
+{% endblock %}
+
+{% block dashboard %}
+<div class="login_form">
+    <h1>Book the spot</h1>
+    <form action="{{url_for('book',id=this_user.id,l_id=l_id)}}" method="post">
+    <label for="spot_id">Spot Id:</label><br>
+    <input type="text" id="spot_id" name="spot_id" placeholder="Spot ID" value="{{spot.spot_id}}" readonly><br>
+
+    <label for="lot_id">Lot Id:</label><br>
+    <input type="text" id="lot_id" name="lot_id" placeholder="L_id" value="{{lot.lot_id}}" readonly><br>
+
+    <label for="user_id">User Id:</label><br>
+    <input type="text" id="user_id" name="user_id" value="{{this_user.id}}" readonly><br>
+
+    <label for="v_no">Vehicle No:</label><br>
+    <input type="text" id="v_no" name="v_no" placeholder="V_No"><br>
+
+    <div class="button">
+        <input type="submit" value="Reserve">
+        <a href="{{url_for('user', id=this_user.id)}}"><input type="button" value="Cancel"></a>
+    </div>
+</form>
+
+    
+</div>
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends 'index.html'%}
+
+{% block l1%}
+<h5>Don't have account? <a href="/register">Register</a></h5>
+{%endblock%}
+
+{%block l2%}
+<div class="login_form">
+                    <h1>Sign Up</h1>
+                    <form action="/login" method="post">
+
+
+                        <label for="email">Registered Email Id:</label><br>
+                        <input type="email" placeholder="Enter your mail" name="email"><br>
+
+                        <label for="password">Password:</label><br>
+                        <input type="password" placeholder="password" name="password"><br>
+                        <input type="submit" value="login" >
+
+                    </form>
+                    
+                     <h5>Don't have account? <a href="/register">Register</a></h5>
+                </div>
+{%endblock%}

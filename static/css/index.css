@@ -1,0 +1,215 @@
+
+
+
+body {
+  margin: 0;
+  padding: 0;
+  /* position: relative; */
+  min-height: 100vh;
+  overflow: scroll;
+  background: rgb(57, 65, 73);
+}
+
+/* 
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; 
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("https://rukminim2.flixcart.com/image/850/1000/jxhv1jk0/poster/h/s/y/medium-anime-city-night-bench-blue-street-light-13-19-inches-original-imaf9hy9htwjm5qg.jpeg?q=20&crop=false");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  filter: blur(2.5px); 
+  z-index: -1; 
+} */
+
+
+.mainbox{
+    /* border: 2px solid red; */
+    height: 100vh;
+    width: 80%;
+    /* margin-top: 1%; */
+    margin: auto;
+}
+.logo{
+    /* border: 2px dotted palevioletred; */
+    margin-top: 1%;
+    border-bottom:2px solid rgba(116, 202, 248, 0.877);
+    /* display: inline; */
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+.logo p{
+    display: inline;
+    letter-spacing: 2px;
+    color: rgb(245, 209, 45);
+}
+.logo img{
+    width: 10vh;
+    /* display: inline; */
+    height: 10vh;
+    padding-left:10vh ;
+    /* box-shadow: rgb(205, 205, 228) 0px 7px 29px 0px; */
+    
+}
+.content{
+    display: flex;
+}
+.desc{
+    /* border: 4px solid rgb(255, 0, 0); */
+    height: 80vh;
+    width: 50%;
+    color: aliceblue;
+    padding: 30px;
+    padding-left: 50px;
+}
+
+.desc h1{
+    font-size: 50px;
+    /* line-height: 0.01; */
+}
+
+.desc h5,a{
+    line-height: 0.005;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.849);
+    letter-spacing: 2px;
+}
+
+
+.desc .line{
+    border: 2px solid aliceblue;
+    width:15%;
+    margin-top: 15vh;
+}
+.desc p{
+    padding-right: 10vh;
+    margin-top: 5vh;
+        color: rgba(255, 255, 255, 0.763);
+
+}
+.desc button{
+    padding:15px 40px;
+    margin-top: 12vh;
+    border-radius: 35px;
+    color: aliceblue;
+    background-color: rgba(255, 189, 7, 0.755);
+    border: none;
+}
+
+.desc button:hover{
+    transform: scale(1.05);
+    background-color: rgb(255, 189, 7);
+}
+
+.desc button:active{
+    transform: scale(0.9);
+}
+.input_part{
+    /* border: 4px solid rgb(0, 255, 30); */
+    height: auto;
+    width: 50%;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.login_form{
+    box-shadow: rgba(198, 198, 244, 0) 0px 7px 29px 0px;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: aliceblue;
+    background: rgba(255, 255, 255, 0.144);
+    border-radius: 35px;
+}
+
+.login_form input{
+    border-radius: 30px;
+    width: 90%;
+    border: none;
+    background: rgba(255, 255, 255, 0.189);
+    font-size: medium;
+    padding: 15px;
+    margin: 10px;
+}
+.login_form label{
+    color: rgba(255, 255, 255, 0.851);
+    margin: 10px;
+    font-size: medium;
+}
+.login_form textarea{
+    border-radius: 15px;
+    border: none;
+    width: 90%;
+    background: rgba(255, 255, 255, 0.189);
+    font-size: medium;
+    padding: 15px;
+    margin: 10px;
+}
+.login_form textarea::placeholder{
+    color: rgba(255, 255, 255, 0.432);
+}
+.login_form input::placeholder{
+    color: rgba(255, 255, 255, 0.432);
+}
+
+
+.login_form input[type="date" i]{
+    color: rgba(255, 255, 255, 0.432);
+    width: 80%;
+
+}
+.login_form input:focus{
+    color: rgba(255, 255, 255, 0.851);
+    background:none;
+}
+.login_form input:hover{
+    transform: scale(1.05);
+}
+.login_form input[type='submit' i]:hover{
+        background-color: rgb(255, 189, 7);
+
+}
+.login_form input[type="submit" i]:active{
+    transform: scale(0.9);
+}
+
+.login_form input[type="submit" i]{
+    padding: 15px 45px;
+    margin:  20px;
+    align-items: center;
+    background-color: rgba(255, 189, 7, 0.755);
+        color: rgba(255, 255, 255, 0.851);
+
+}
+.login_form input[type='button' i]:hover{
+        background-color: rgb(255, 189, 7);
+
+}
+.login_form input[type="button" i]:active{
+    transform: scale(0.9);
+}
+
+.login_form input[type="button" i]{
+    padding: 15px 45px;
+    margin:  20px;
+    align-items: center;
+    background-color: rgba(255, 189, 7, 0.755);
+        color: rgba(255, 255, 255, 0.851);
+
+}
+
+.login_form h5{
+    line-height: 0.005;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.849);
+    letter-spacing: 2px;
+}
